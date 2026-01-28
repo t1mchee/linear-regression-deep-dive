@@ -1,8 +1,6 @@
 # Linear Regression Deep Dive: From Scratch Implementation
 
-A comprehensive, educational Jupyter notebook that implements standard linear regression, Ridge (L2), and Lasso (L1) regularization from first principles using minimal libraries.
-
-## What's Inside
+Educational Jupyter notebook that implements standard linear regression, Ridge (L2), and Lasso (L1) regularization from first principles using minimal libraries.
 
 This notebook provides a complete understanding of linear regression techniques by building everything step-by-step:
 
@@ -128,13 +126,4 @@ After mastering this notebook, consider:
 4. Creating train/test splits for evaluation
 5. Comparing with scikit-learn implementations
 6. Extending to logistic regression
-
-## Notes
-
-- All equations are written in LaTeX for clarity
-- Each code cell has extensive comments
-- Visualizations are designed to build intuition
-- Functions are reusable for your own experiments
-
-Enjoy your journey into the mathematics of machine learning! 🚀
 
